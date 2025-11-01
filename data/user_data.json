@@ -1,0 +1,81 @@
+{
+    "general_statistics": {
+        "total_rounds": 16,
+        "total_matches": 1,
+        "win": 3,
+        "lost": 4,
+        "draw": 7
+    },
+    "prob_start": {
+        "rock": 0,
+        "paper": 0,
+        "scissors": 1
+    },
+    "simple_event": {
+        "win": {
+            "repeat": 3,
+            "change": 0
+        },
+        "lost": {
+            "repeat": 4,
+            "change": 0
+        },
+        "draw": {
+            "repeat": 7,
+            "change": 0
+        }
+    },
+    "specific_event": {
+        "win": {
+            "rock": {
+                "rock": 0,
+                "paper": 0,
+                "scissors": 0
+            },
+            "paper": {
+                "rock": 0,
+                "paper": 0,
+                "scissors": 0
+            },
+            "scissors": {
+                "rock": 0,
+                "paper": 0,
+                "scissors": 3
+            }
+        },
+        "lost": {
+            "rock": {
+                "rock": 0,
+                "paper": 0,
+                "scissors": 0
+            },
+            "paper": {
+                "rock": 0,
+                "paper": 0,
+                "scissors": 0
+            },
+            "scissors": {
+                "rock": 0,
+                "paper": 0,
+                "scissors": 4
+            }
+        },
+        "draw": {
+            "rock": {
+                "rock": 0,
+                "paper": 0,
+                "scissors": 0
+            },
+            "paper": {
+                "rock": 0,
+                "paper": 0,
+                "scissors": 0
+            },
+            "scissors": {
+                "rock": 0,
+                "paper": 0,
+                "scissors": 7
+            }
+        }
+    }
+}

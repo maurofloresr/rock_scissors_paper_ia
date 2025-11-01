@@ -1,0 +1,137 @@
+[
+    {
+        "result": "first",
+        "machine": "rock",
+        "user": "scissors"
+    },
+    {
+        "result": "lost",
+        "machine": "rock",
+        "user": "scissors"
+    },
+    {
+        "result": "lost",
+        "machine": "scissors",
+        "user": "scissors"
+    },
+    {
+        "result": "draw",
+        "machine": "paper",
+        "user": "scissors"
+    },
+    {
+        "result": "win",
+        "machine": "rock",
+        "user": "scissors"
+    },
+    {
+        "result": "lost",
+        "machine": "scissors",
+        "user": "scissors"
+    },
+    {
+        "result": "draw",
+        "machine": "scissors",
+        "user": "scissors"
+    },
+    {
+        "result": "draw",
+        "machine": "scissors",
+        "user": "scissors"
+    },
+    {
+        "result": "draw",
+        "machine": "scissors",
+        "user": "scissors"
+    },
+    {
+        "result": "draw",
+        "machine": "paper",
+        "user": "scissors"
+    },
+    {
+        "result": "win",
+        "machine": "rock",
+        "user": "scissors"
+    },
+    {
+        "result": "lost",
+        "machine": "scissors",
+        "user": "scissors"
+    },
+    {
+        "result": "draw",
+        "machine": "paper",
+        "user": "scissors"
+    },
+    {
+        "result": "win",
+        "machine": "scissors",
+        "user": "scissors"
+    },
+    {
+        "result": "draw",
+        "machine": "scissors",
+        "user": "scissors"
+    },
+    {
+        "result": "draw",
+        "machine": "rock",
+        "user": "scissors"
+    },
+    {
+        "result": "first",
+        "machine": "rock",
+        "user": "rock"
+    },
+    {
+        "result": "first",
+        "machine": "scissors",
+        "user": "rock"
+    },
+    {
+        "result": "win",
+        "machine": "paper",
+        "user": "rock"
+    },
+    {
+        "result": "lost",
+        "machine": "scissors",
+        "user": "rock"
+    },
+    {
+        "result": "win",
+        "machine": "paper",
+        "user": "rock"
+    },
+    {
+        "result": "lost",
+        "machine": "rock",
+        "user": "rock"
+    },
+    {
+        "result": "draw",
+        "machine": "scissors",
+        "user": "rock"
+    },
+    {
+        "result": "win",
+        "machine": "paper",
+        "user": "rock"
+    },
+    {
+        "result": "lost",
+        "machine": "rock",
+        "user": "rock"
+    },
+    {
+        "result": "draw",
+        "machine": "scissors",
+        "user": "rock"
+    },
+    {
+        "result": "win",
+        "machine": "scissors",
+        "user": "rock"
+    }
+]
